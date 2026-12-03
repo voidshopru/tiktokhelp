@@ -124,7 +124,7 @@ for k, v in DEFAULT.items():
                 for ssk, ssv in sv.items():
                                     cfg[k][sk].setdefault(ssk, ssv)
                             else:
-                                cfg[k].setdefault(sk, sv)
+         cfg[k].setdefault(sk, sv)
 
                 LOG, STOP, RUN = [], threading.Event(), {"on": False}
                 STATE_LOCK = threading.Lock()
